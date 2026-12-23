@@ -1,0 +1,267 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #eef6fc;
+  color: #1e293b;
+  font-size: 16px;
+  padding-top: 56px;
+}
+
+.navbar-lightblue {
+  background-color: #d6ecfa;
+  border-bottom: 1px solid #b8dcf5;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #cde7f8 0%, #e4f2fc 80%);
+  padding: 40px 0 32px;
+  border-bottom: 1px solid #b8dcf5;
+  color: #1e293b;
+}
+
+.section-heading {
+  padding-left: 12px;
+  border-left: 4px solid #3898ec;
+  color: #0f3d66;
+  font-weight: 700;
+}
+
+hr {
+  border-top-color: #c7e2f5;
+}
+
+.drama-card {
+  background-color: #ffffff;
+  border: 1px solid #cce4f7;
+  border-radius: 8px;
+  overflow: hidden;
+  color: #1e293b;
+  box-shadow: 0 2px 8px rgba(30, 90, 140, 0.06);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-title {
+  color: #0f3d66;
+  font-weight: 700;
+}
+
+.card-text {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.badge-sky {
+  background-color: #3898ec;
+  color: #ffffff;
+}
+
+/* ================= #s1 輕鬆：溫暖鵝黃／杏色系 ================= */
+#s1 {
+  background-color: #fffbeb;
+  color: #451a03;
+  padding-bottom: 24px;
+}
+
+#s1 .section-heading {
+  color: #92400e;
+  border-left-color: #f59e0b;
+}
+
+#s1 hr {
+  border-top-color: #fde68a;
+}
+
+#s1 .drama-card {
+  background-color: #ffffff;
+  border-color: #fcd34d;
+  color: #451a03;
+}
+
+#s1 .card-title {
+  color: #92400e;
+}
+
+#s1 .card-text {
+  color: #78350f;
+}
+
+/* ================= #s2 醫療：清爽薄荷／青綠系 ================= */
+#s2 {
+  background-color: #ecfdf5;
+  color: #064e3b;
+  padding-bottom: 24px;
+}
+
+#s2 .section-heading {
+  color: #065f46;
+  border-left-color: #10b981;
+}
+
+#s2 hr {
+  border-top-color: #a7f3d0;
+}
+
+#s2 .drama-card {
+  background-color: #ffffff;
+  border-color: #6ee7b7;
+  color: #064e3b;
+}
+
+#s2 .card-title {
+  color: #065f46;
+}
+
+#s2 .card-text {
+  color: #047857;
+}
+
+/* ================= #s3 感人：柔和薰衣草／粉紫系 ================= */
+#s3 {
+  background-color: #fdf4ff;
+  color: #4a044e;
+  padding-bottom: 24px;
+}
+
+#s3 .section-heading {
+  color: #86198f;
+  border-left-color: #d946ef;
+}
+
+#s3 hr {
+  border-top-color: #f5d0fe;
+}
+
+#s3 .drama-card {
+  background-color: #ffffff;
+  border-color: #e879f9;
+  color: #4a044e;
+}
+
+#s3 .card-title {
+  color: #86198f;
+}
+
+#s3 .card-text {
+  color: #701a75;
+}
+
+/* ================= #s4 驚悚：深沉暗紅／酒紅系 ================= */
+#s4 {
+  background-color: #1f1215;
+  color: #ffe4e6;
+  padding-bottom: 24px;
+}
+
+#s4 .section-heading {
+  color: #fda4af;
+  border-left-color: #e11d48;
+}
+
+#s4 hr {
+  border-top-color: #4c1d24;
+}
+
+#s4 .drama-card {
+  background-color: #2b181d;
+  border-color: #9f1239;
+  color: #ffe4e6;
+}
+
+#s4 .card-title {
+  color: #fecdd3;
+}
+
+#s4 .card-text {
+  color: #fda4af;
+}
+
+/* ================= 統一按鈕：看看預告 vs 劇情簡介 ================= */
+
+/* 1. 看看預告（實心藍色系） */
+.drama-card a[href*="youtube.com"],
+.drama-card a[href*="youtu.be"] {
+  background-color: #578afa;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.drama-card a[href*="youtube.com"]:hover,
+.drama-card a[href*="youtu.be"]:hover,
+.drama-card a[href*="youtube.com"]:focus,
+.drama-card a[href*="youtu.be"]:focus {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+/* 2. 劇情簡介（半透底 + 青色框線與文字，淺色與深色卡片皆清晰） */
+.drama-card a[href*="wikipedia.org"] {
+  background-color: rgba(13, 148, 136, 0.12);
+  border-color: #14b8a6;
+  color: #2dd4bf;
+}
+
+#s1 .drama-card a[href*="wikipedia.org"],
+#s2 .drama-card a[href*="wikipedia.org"],
+#s3 .drama-card a[href*="wikipedia.org"] {
+  color: #0f766e;
+}
+
+.drama-card a[href*="wikipedia.org"]:hover,
+.drama-card a[href*="wikipedia.org"]:focus {
+  background-color: #0d9488;
+  border-color: #0d9488;
+  color: #ffffff;
+}
+
+/* 回到頂端按鈕 */
+.toTop-arrow {
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 33%;
+  opacity: 0.9;
+  background: #3898ec;
+  cursor: pointer;
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  display: none;
+  z-index: 1030;
+}
+
+.toTop-arrow::before,
+.toTop-arrow::after {
+  width: 18px;
+  height: 4px;
+  border-radius: 3px;
+  background: #ffffff;
+  position: absolute;
+  content: "";
+  top: 50%;
+}
+
+.toTop-arrow::before {
+  transform: rotate(-45deg);
+  left: 8px;
+}
+
+.toTop-arrow::after {
+  transform: rotate(45deg);
+  right: 8px;
+}
+
+.toTop-arrow:focus {
+  outline: none;
+}
